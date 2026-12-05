@@ -1,4 +1,4 @@
-# iot-probe (prototype v0.2)
+# iot-probe (prototype v0.3)
 
 Read-only Modbus TCP field probe. Scans units, reads registers (FC03/FC04
 only — writes are refused in code), auto-tries all byte-order / word-swap
@@ -21,7 +21,7 @@ under `float32[CDAB]` without being told the order.
 
 ## Scope / honest limits (v0.1)
 
-- Modbus TCP only. No RTU/serial yet, no BACnet yet (Pro-stage scope).
+- Modbus TCP + RTU-over-TCP (serial servers) with CRC checks; BACnet/IP Who-Is discovery and ReadProperty parsing. No native serial port yet, no MS/TP.
 - Plausibility filter is crude (range check): -772.0 can pass as
   "plausible". Ranking interpretations needs sensor-range priors.
 - Verified only against the built-in simulator. Zero real devices so far —

@@ -145,7 +145,7 @@ def export_bundle(path, payload):
     """One-click diagnostics bundle: everything a senior needs to debug
     a junior's site visit, in one zip. JSON only, no proprietary format."""
     import zipfile
-    manifest = {"tool": "iot-probe", "version": "0.2", "read_only": True,
+    manifest = {"tool": "iot-probe", "version": "0.3", "read_only": True,
                 "exported_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("manifest.json", json.dumps(manifest, indent=2))
@@ -376,3 +376,143 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# ---------- Modbus RTU framing (v0.3, transport-agnostic) ----------
+
+def crc16_modbus(data):
+    crc = 0xFFFF
+    for b in data:
+        crc ^= b
+        for _ in range(8):
+            crc = (crc >> 1) ^ 0xA001 if crc & 1 else crc >> 1
+    return crc
+
+def build_rtu_request(unit, fc, addr, count):
+    if fc not in (0x03, 0x04):
+        raise ModbusError("read-only tool: only FC03/FC04 allowed")
+    body = struct.pack(">BBHH", unit, fc, addr, count)
+    return body + struct.pack("<H", crc16_modbus(body))
+
+def parse_rtu_response(frame, expect_unit=None, expect_fc=None):
+    if len(frame) < 5:
+        raise ModbusError("rtu frame too short")
+    body, got_crc = frame[:-2], struct.unpack("<H", frame[-2:])[0]
+    if crc16_modbus(body) != got_crc:
+        raise ModbusError("rtu CRC mismatch")
+    unit, fc = body[0], body[1]
+    if expect_unit is not None and unit != expect_unit:
+        raise ModbusError("rtu unit mismatch")
+    if fc & 0x80:
+        raise ModbusError(f"modbus exception code {body[2]}")
+    if expect_fc is not None and fc != expect_fc:
+        raise ModbusError("rtu function mismatch")
+    n = body[2]
+    data = body[3:3 + n]
+    return list(struct.unpack(">" + "H" * (len(data) // 2), data))
+
+class ModbusRTUoverTCP:
+    """RTU framing over a TCP socket (serial-device-server gateways)."""
+    def __init__(self, host, port, timeout=2.0):
+        self.host, self.port, self.timeout = host, port, timeout
+    def read_holding(self, unit, addr, count):
+        return self._read(unit, 0x03, addr, count)
+    def read_input(self, unit, addr, count):
+        return self._read(unit, 0x04, addr, count)
+    def _read(self, unit, fc, addr, count):
+        req = build_rtu_request(unit, fc, addr, count)
+        with socket.create_connection((self.host, self.port), timeout=self.timeout) as s:
+            s.settimeout(self.timeout)
+            s.sendall(req)
+            head = self._recv_exact(s, 3)          # unit, fc, bytecount / exc
+            if head[1] & 0x80:
+                tail = self._recv_exact(s, 2)
+                return parse_rtu_response(head + b"\x00" + tail, unit, fc)
+            n = head[2]
+            rest = self._recv_exact(s, n + 2)       # data + crc
+            return parse_rtu_response(head + rest, unit, fc)
+    @staticmethod
+    def _recv_exact(s, n):
+        buf = b""
+        while len(buf) < n:
+            c = s.recv(n - len(buf))
+            if not c:
+                raise ModbusError("connection closed early")
+            buf += c
+        return buf
+
+class SimRTUServer(threading.Thread):
+    """RTU-over-TCP simulator sharing the demo register bank (unit,fc,addr)."""
+    def __init__(self, bank, port=0):
+        super().__init__(daemon=True)
+        self.bank = bank
+        self.sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        self.sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        self.sock.bind(("127.0.0.1", port)); self.sock.listen(5)
+        self.port = self.sock.getsockname()[1]
+    def run(self):
+        while True:
+            try: conn, _ = self.sock.accept()
+            except OSError: return
+            threading.Thread(target=self._handle, args=(conn,), daemon=True).start()
+    def _handle(self, conn):
+        with conn:
+            conn.settimeout(5)
+            try:
+                req = b""
+                while len(req) < 8:
+                    c = conn.recv(8 - len(req))
+                    if not c: return
+                    req += c
+                unit, fc, addr, count = struct.unpack(">BBHH", req[:6])
+                vals, err = [], None
+                for i in range(count):
+                    k = (unit, fc, addr + i)
+                    if k not in self.bank: err = 0x02; break
+                    vals.append(self.bank[k])
+                if err:
+                    body = bytes([unit, fc | 0x80, err])
+                else:
+                    data = struct.pack(">" + "H" * len(vals), *vals)
+                    body = bytes([unit, fc, len(data)]) + data
+                conn.sendall(body + struct.pack("<H", crc16_modbus(body)))
+            except Exception:
+                return
+    def stop(self):
+        self.sock.close()
+
+# ---------- BACnet ReadProperty (v0.3, single property, read-only) ----------
+
+def build_read_property(obj_type, instance, prop_id):
+    oid = (obj_type << 22) | (instance & 0x3FFFFF)
+    apdu = bytes([0x00, 0x05, 0x0C])                      # confirmed req, max seg/apdu, invoke 0x0C? invoke id below
+    apdu = bytes([0x00, 0x05, 0x01, 0x0C])                # invoke id 0x01, service 0x0C ReadProperty
+    apdu += bytes([0x0C]) + struct.pack(">I", oid)        # ctx 0: object id
+    body = _bacnet_uint(prop_id)
+    apdu += bytes([0x19]) + body if False else bytes([(1 << 4) | 0x08 | len(body)]) + body  # ctx 1: property id
+    npdu = bytes([0x01, 0x04])
+    bvlc = bytes([0x81, 0x0A]) + struct.pack(">H", 4 + len(npdu) + len(apdu))
+    return bvlc + npdu + apdu
+
+def parse_read_property_ack(data):
+    """Extract the returned value bytes from a ReadProperty ACK.
+    Returns dict with raw value hex and best-effort decoded number."""
+    try:
+        i = data.find(b"\x30\x0c")                        # ACK pdu type 0x30, service 0x0C
+        if i < 0: return None
+        apdu = data[i:]
+        # opening tag 0x3E, then application-tagged value, closing 0x3F
+        s = apdu.find(b"\x3e"); e = apdu.find(b"\x3f", s)
+        if s < 0 or e < 0: return None
+        val = apdu[s + 1:e]
+        if not val: return None
+        tag, ln = val[0], val[0] & 0x07
+        out = {"raw": val.hex()}
+        if tag >> 4 == 2:                                  # unsigned int
+            out["value"] = int.from_bytes(val[1:1 + ln], "big")
+        elif tag >> 4 == 4 and ln == 4:                    # real
+            out["value"] = struct.unpack(">f", val[1:5])[0]
+        elif tag >> 4 == 9 and ln == 2:                    # enumerated
+            out["value"] = int.from_bytes(val[1:3], "big")
+        return out
+    except Exception:
+        return None

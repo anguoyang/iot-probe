@@ -68,5 +68,54 @@ def run():
     print(f"\n{passed} passed, {failed} failed")
     return failed
 
+
+
+def run_v03():
+    from iot_probe import (crc16_modbus, build_rtu_request, parse_rtu_response,
+                           ModbusRTUoverTCP, SimRTUServer, build_read_property,
+                           parse_read_property_ack)
+    import struct as _s
+    passed = failed = 0
+    def check(name, cond):
+        nonlocal passed, failed
+        if cond: passed += 1; print(f"PASS {name}")
+        else: failed += 1; print(f"FAIL {name}")
+    # CRC known vector: 01 03 0000 000A -> C5CD (lo first)
+    check("crc known vector", crc16_modbus(bytes.fromhex("01030000000a")) == 0xCDC5)
+    # RTU roundtrip on simulator
+    srv = SimRTUServer(demo_bank()); srv.start()
+    try:
+        c = ModbusRTUoverTCP("127.0.0.1", srv.port, timeout=2.0)
+        check("rtu read reg0=245", c.read_holding(1, 0, 1) == [245])
+        regs = c.read_holding(1, 1, 2)
+        check("rtu word-swapped regs", regs == [0, 16836])
+        try:
+            c.read_holding(1, 99, 1); check("rtu illegal addr raises", False)
+        except Exception:
+            check("rtu illegal addr raises", True)
+    finally:
+        srv.stop()
+    # corrupted CRC must be rejected
+    frame = bytearray(build_rtu_request(1, 3, 0, 1)); frame[-1] ^= 0xFF
+    try:
+        parse_rtu_response(bytes(frame)); check("bad crc rejected", False)
+    except Exception:
+        check("bad crc rejected", True)
+    # RTU write FC refused at build time
+    try:
+        build_rtu_request(1, 0x06, 0, 1); check("rtu write refused", False)
+    except Exception:
+        check("rtu write refused", True)
+    # BACnet ReadProperty: build sane, parse crafted ACK (present-value real 24.5)
+    rp = build_read_property(0, 1234, 85)
+    check("readprop builds", rp[0] == 0x81 and b"\x0c" in rp)
+    oid = (0 << 22) | 1234
+    ack = b"\x81\x0a\x00\x22\x01\x00" + b"\x30\x0c\x01" + b"\x0c" + _s.pack(">I", oid) \
+        + b"\x19\x55" + b"\x3e" + b"\x44" + _s.pack(">f", 24.5) + b"\x3f"
+    got = parse_read_property_ack(ack)
+    check("readprop ack parses 24.5", got and abs(got["value"] - 24.5) < 1e-6)
+    print(f"\nv0.3: {passed} passed, {failed} failed")
+    return failed
+
 if __name__ == "__main__":
-    sys.exit(1 if run() else 0)
+    sys.exit(1 if (run() or run_v03()) else 0)

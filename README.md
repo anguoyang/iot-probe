@@ -1,6 +1,6 @@
 # iot-probe (prototype v0.3)
 
-Read-only Modbus TCP field probe. Scans units, reads registers (FC03/FC04
+Read-only Modbus TCP/RTU field probe with BACnet/IP discovery. Scans units, reads registers (FC03/FC04
 only — writes are refused in code), auto-tries all byte-order / word-swap
 interpretations of 32-bit values, flags physically plausible floats, and
 exports a point table to CSV. Pure Python stdlib, no dependencies.
@@ -17,7 +17,7 @@ under `float32[CDAB]` without being told the order.
 
 ## Test
 
-    python3 tests/test_probe.py     # 9 checks against the built-in simulator
+    python3 tests/test_probe.py     # 24 checks against the built-in simulators
 
 ## Scope / honest limits (v0.1)
 
@@ -26,3 +26,19 @@ under `float32[CDAB]` without being told the order.
   "plausible". Ranking interpretations needs sensor-range priors.
 - Verified only against the built-in simulator. Zero real devices so far —
   that is exactly what the validation stage is for.
+
+## Field testers wanted (free Pro seat)
+
+This tool has only met simulators so far. If you run it against a real
+device and file a field report (issue template included), and we can
+reproduce your case, you get a **free Pro seat** when Pro ships
+(planned: BACnet point export to EDE / Niagara-ready CSV, bulk point-list
+checking, $149 one-time). Wrong results are the most valuable reports -
+attach the diagnostics bundle (`probe --bundle diag.zip`).
+
+## Why free?
+
+The probe is the free layer. The paid layer is a Gumroad pack for
+working SIs: the dual-protocol workbench, engineering-format exports,
+and a library of verified point tables. No subscription, no per-point
+fees, no cloud account.

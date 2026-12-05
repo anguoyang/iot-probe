@@ -1,6 +1,6 @@
 # iot-probe 14 天行为验证台账
 
-起算：2026-12-08（首帖日，r/BuildingAutomation 用户亲发）。截止：2026-12-22 23:59 JST。
+起算：2026-12-06（首帖日 — 用户 12-06 晨改令由 Muse 先发踮子帖，r/BuildingAutomation 已上线：https://www.reddit.com/r/BuildingAutomation/comments/1ydt391/i_got_tired_of_guessing_byte_order_on_site_so_i/ ）。截止：2026-12-20 23:59 JST。
 门槛（全过才立项做 Pro 数字包，任一不过即毙，不延期不降线）：
 - 下载 ≥100（只计 GitHub Release 实际下载数，逐条记来源；star 不计入，仅在台账末尾单列状态记录）
 - 具名工程师具体问题 ≥10（在职工程师、带设备型号与具体现场问题；夸奖不计）
@@ -12,7 +12,7 @@
 
 | 日期 | 下载累计 | 具名问题累计 | 意向累计 | 早鸟付款累计 | 备注 |
 |---|---|---|---|---|---|
-| （未开始） | 0 | 0 | 0 | 0 | 等 12-08 首帖 |
+| 2026-12-06 | 0 | 0 | 0 | 0 | 首帖已发（r/BuildingAutomation，见上链接）；12-08 改发 r/PLC 第二帖（用户亲发） |
 
 ## 下载明细
 

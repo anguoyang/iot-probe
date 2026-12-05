@@ -36,6 +36,11 @@ reproduce your case, you get a **free Pro seat** when Pro ships
 checking, $149 one-time). Wrong results are the most valuable reports -
 attach the diagnostics bundle (`probe --bundle diag.zip`).
 
+## Field guides
+
+- [The byte-order trap](docs/byte-order-trap.md) - why your float is garbage, and the 4 orders explained
+- [The address-offset trap](docs/address-offset-trap.md) - 40001 vs 40000, the off-by-one that looks like a wiring fault
+
 ## Why free?
 
 The probe is the free layer. The paid layer is a Gumroad pack for

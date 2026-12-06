@@ -23,7 +23,7 @@ Included when Pro ships:
 
 Terms:
   - Pro is in development and so far tested against simulators only.
-  - If Pro has not shipped by March 31, 2026, email us for a full
+  - If Pro has not shipped by March 31, 2027, email us for a full
     refund of this purchase, no questions asked.
   - Priority testing: reply to your purchase receipt with your two most
     common device models and we will test against those first.

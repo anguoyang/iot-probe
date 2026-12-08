@@ -13,6 +13,8 @@
 | 日期 | 下载累计 | 具名问题累计 | 意向累计 | 早鸟付款累计 | 备注 |
 |---|---|---|---|---|---|
 | 2026-12-06 | 0 | 0 | 0 | 0 | 首帖已发（r/BuildingAutomation，见上链接）；12-08 改发 r/PLC 第二帖（用户亲发）；12-06 补挂 Release 资产后下载才可计数，基线 0（见下载明细）；早鸟收款通道已开：Gumroad $129 商品上线 https://edgemodellab.gumroad.com/l/cnxils （页面已回源核验：$129/InStock/预售＋开发中＋2027-03-31 不发货全额退款三项齐），链接已挂 v0.3 Release 页 |
+| 2026-12-07 | 0 | 0 | 0 | 0 | 下载晨间 gh API 实查仍 0 |
+| 2026-12-08 | 0 | 0 | 0 | 0 | 下载晚间 gh API 实查仍 0、star 0。首看数据（12-08 22:1x 设备浏览器只读核查，来源＝各帖 Post Insights）：外部首帖 r/BuildingAutomation 浏览 5,760、score 10、评论 12（新增 Relevant_Throat_7277、PV_DAQ、hunterguy35、twobarb 等）、赞率 70.8%、分享 2；自有社区种子帖浏览 RS-485 58／偏移 47／欢迎 71／Practical 字节序 65，评论全 0；社区周访客 Industrial 1、Practical 3（About 页）。AI 观察：无 bot/ChatGPT/spam 指控；vibe coded 质疑仍在（Capital_Rule6428、filipo11121），但 ApexConsulting 已公开反驳质疑者。评论均为表态/讨论、无具体设备问题，具名问题仍 0。今晚 22:30 用户亲发 r/PLC 第二帖（关键动作台账第 4 条） |
 
 ## 下载明细
 

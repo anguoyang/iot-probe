@@ -5,6 +5,10 @@ only — writes are refused in code), auto-tries all byte-order / word-swap
 interpretations of 32-bit values, flags physically plausible floats, and
 exports a point table to CSV. Pure Python stdlib, no dependencies.
 
+## Download
+
+**[⬇ iot-probe-v0.3.zip](https://github.com/anguoyang/iot-probe/releases/download/v0.3/iot-probe-v0.3.zip)** — unzip and run, nothing to install (Python 3.8+). Release notes: [v0.3](https://github.com/anguoyang/iot-probe/releases/tag/v0.3).
+
 ## Run the demo (no hardware)
 
     python3 iot_probe.py serve --port 1502        # built-in demo device, unit 1

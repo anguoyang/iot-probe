@@ -15,6 +15,7 @@
 | 2026-12-06 | 0 | 0 | 0 | 0 | 首帖已发（r/BuildingAutomation，见上链接）；12-08 改发 r/PLC 第二帖（用户亲发）；12-06 补挂 Release 资产后下载才可计数，基线 0（见下载明细）；早鸟收款通道已开：Gumroad $129 商品上线 https://edgemodellab.gumroad.com/l/cnxils （页面已回源核验：$129/InStock/预售＋开发中＋2027-03-31 不发货全额退款三项齐），链接已挂 v0.3 Release 页 |
 | 2026-12-07 | 0 | 0 | 0 | 0 | 下载晨间 gh API 实查仍 0 |
 | 2026-12-08 | 0 | 0 | 0 | 0 | 下载晚间 gh API 实查仍 0、star 0。首看数据（12-08 22:1x 设备浏览器只读核查，来源＝各帖 Post Insights）：外部首帖 r/BuildingAutomation 浏览 5,760、score 10、评论 12（新增 Relevant_Throat_7277、PV_DAQ、hunterguy35、twobarb 等）、赞率 70.8%、分享 2；自有社区种子帖浏览 RS-485 58／偏移 47／欢迎 71／Practical 字节序 65，评论全 0；社区周访客 Industrial 1、Practical 3（About 页）。AI 观察：无 bot/ChatGPT/spam 指控；vibe coded 质疑仍在（Capital_Rule6428、filipo11121），但 ApexConsulting 已公开反驳质疑者。评论均为表态/讨论、无具体设备问题，具名问题仍 0。今晚 22:30 用户亲发 r/PLC 第二帖（关键动作台账第 4 条） |
+| 2026-12-09 | 0 | 0 | 0 | 0 | 下载晚间 gh API 实查仍 0、star 0。主动出击第一批 4 条回复已发（r/PLC×3、r/BuildingAutomation×1，16:29–16:33，链接见 ENGAGEMENT_ROUND1 登记表），18:35 检查无新回复、无质疑信号。r/PLC 第二帖 21:55 叫停：用户发帖时发现社区规则三条冲突（禁 AI 文本含评论／禁自推／标题须完整问题），今晚不发；规则普查 7/7 完成（COMMUNITY_RULES.md）：r/PLC 判放弃（AI 代发）、BA 可蹲、HVAC 慎用；已发 3 条 r/PLC 回复与规则 1 冲突，删/留待用户裁定。Node-RED 第三帖终稿已备（发布等硬门裁定） |
 
 ## 下载明细
 

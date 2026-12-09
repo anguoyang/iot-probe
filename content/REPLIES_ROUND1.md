@@ -28,11 +28,12 @@ Quick way to split it: point a laptop Modbus client at the gateway's IP and read
 - 标记：初稿用了「先否定再肯定」（"it's not a settings problem, it's a visibility problem"）、三段式分层列点（沉默/回码/超时同句式）、em dash 两处连用。
 - 改写：否定式删掉、直接讲监听这一步；三种结果改成长短不齐的自然句；破折号降到一处。
 - 复核：事实锚点＝帖内已知（MSG_MODBUS 报 Error 55、已试 120Ω 终端、A/B 与参数前人已覆盖、最新建议是改 CIP Serial 默认值且楼主未回）；未凭记忆解码 Error 55 的含义、未编驱动器参数号。零漂移。
+- 送签后自查追加（2026-12-09 16:2x，按保号新规）：三分支原是同句式 If…If…If…，已把第二分支改问句式、第三分支改 And when…，打散节拍后再送。
 
 Reply:
 Most of the settings side is covered above, so one observation that splits the rest: hang a laptop with a USB-RS485 adapter on the same pair, listen-only, and fire the MSG once.
 
-If nothing shows up on the wire at all, the 850 never transmitted and you're in channel config / MSG setup territory, not drive territory. If the request is there and the drive stays silent, it's the drive end — address, baud/parity, or comm loss behavior. If the drive answers and the MSG still errors, the reply is coming back in a shape or timing the 850 doesn't accept.
+If nothing shows up on the wire at all, the 850 never transmitted and you're in channel config / MSG setup territory, not drive territory. Request visible but the drive stays silent? That's the drive end — address, baud/parity, or comm loss behavior. And when the drive does answer yet the MSG still errors, the reply is coming back in a shape or timing the 850 doesn't accept.
 
 Saves swapping parameters one at a time. Half the guesses in this thread die with that single capture.
 

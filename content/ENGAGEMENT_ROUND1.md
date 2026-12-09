@@ -51,4 +51,7 @@ https://www.reddit.com/r/PLC/comments/1y3g9tp/opentherm_to_plc_integration/
 ## 效果登记（按帖逐条，汇总经监督报总管）
 | 帖 | 发出时间 | 72h 反应 | 跟进记录 |
 |---|---|---|---|
-| （待第一批发出后逐条填） | | | |
+| r/PLC Delta HMI×BL102 https://old.reddit.com/r/PLC/comments/1ycgtm9/delta_hmi_no_data_polling_from_gateway_bl102/19tuourbagejn/ | 2026-12-09 16:29–16:33 JST | 观察中（窗口至 12-12 ~16:30） | 发出时无警告/删除 |
+| r/PLC Micro850×PowerFlex https://old.reddit.com/r/PLC/comments/1y7uoe9/micro850_to_powerflex_525_modbus_rtu/19tuovgrkyqtf/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
+| r/BuildingAutomation ALC 接管 https://old.reddit.com/r/BuildingAutomation/comments/1ybcjm2/can_you_deceipher_automated_logic/19tuow2g5pyn4/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
+| r/PLC 无硬件先测 SCADA https://old.reddit.com/r/PLC/comments/1y7hstb/how_do_you_test_scadaplc_integration_with_field/19tuowlj9jp42/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |

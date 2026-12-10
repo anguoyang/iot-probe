@@ -55,3 +55,7 @@ https://www.reddit.com/r/PLC/comments/1y3g9tp/opentherm_to_plc_integration/
 | r/PLC Micro850×PowerFlex https://old.reddit.com/r/PLC/comments/1y7uoe9/micro850_to_powerflex_525_modbus_rtu/19tuovgrkyqtf/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
 | r/BuildingAutomation ALC 接管 https://old.reddit.com/r/BuildingAutomation/comments/1ybcjm2/can_you_deceipher_automated_logic/19tuow2g5pyn4/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
 | r/PLC 无硬件先测 SCADA https://old.reddit.com/r/PLC/comments/1y7hstb/how_do_you_test_scadaplc_integration_with_field/19tuowlj9jp42/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
+
+## 2026-12-11 05:41–05:44 复查（浏览器只读，5 帖全开）
+- 4 条回复帖：我方评论下新回复全 0；Delta 帖评论 4、Micro850 帖 19、ALC 帖 23、SCADA 帖 8。SCADA 帖我方评论 score 0（赞率 18–30%，被踩，无文字质疑）。
+- BA 首帖：浏览 6,532（12-08 为 5,760）、score 12、评论 13、赞率 73.1%、分享 2。12-09 有 bacmod 在我方评论下留一条技术建议（读 Device Object 的 Object_List＋ReadPropertyMultiple）——是给建议、不是提问，不计具名问题。

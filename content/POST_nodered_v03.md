@@ -17,7 +17,7 @@ Half the Modbus questions here seem to start the same way: the flow runs, the va
 
 I started pre-checking devices with a small standalone probe before Node-RED gets involved. It reads holding/input registers read-only, tries the four float word orders (ABCD, BADC, CDAB, DCBA) against a plausibility range, checks the 40001-vs-40000 offset, and exports a CSV point list. When the CSV values match the device's own display, whatever goes wrong later is in my flow, not in the register map. That split has saved me real time.
 
-Honest limits: it has only ever run against its own built-in simulator (24/24 self-tests). No real PLC or meter has touched it, no native serial support yet, and it will never write — the code only has FC03/FC04.
+It has only ever run against its own built-in simulator (24/24 self-tests). No real PLC or meter has touched it. Native serial support isn't in there yet either, and it will never write — the code only has FC03/FC04.
 
 If you poll Modbus gear with Node-RED: what does your pre-check look like before a device goes into a flow? Genuinely looking for the step I'm missing, and if anyone runs the probe against real hardware and the word-order pick is wrong, that diagnostics output is the most useful thing you could send me.
 

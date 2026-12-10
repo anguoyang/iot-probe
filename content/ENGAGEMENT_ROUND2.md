@@ -3,8 +3,8 @@
 普查范围：r/BuildingAutomation＋r/HVAC，站内搜索 modbus/bacnet/rs485/register/gateway/integration（按 New），窗口 2026-11-29～12-09，逐帖读评论判结案。r/PLC 已因规则 1 出局，不再搜。
 
 ## 候选（3 条，全在 r/BuildingAutomation）
-1. **Johnson Control EASY IO**（强对口，未结案）https://www.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/
-   12-09 20:55 发帖、3 评论。EasyIO FC20 从站经 FW14 拉进 Niagara（BACnet/IP），问点位会不会自动变成 BACnet 点。已有回复说不会、要在 EasyIO 程序里加 BACnet 块；楼主追问是不是用 Sedona 配，无人答。我方能补：Sedona/CPT 里暴露 BACnet 对象的步骤＋Niagara discovery 验证法。帖子新鲜（2 小时），是第二批首选。
+1. **Johnson Control EASY IO**（强对口）https://www.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/
+   【12-11 全文复核修正】评论实际 10 条（普查时按搜索口径记 3 条，不准）。楼主追问的 Sedona 问题已被 Naxster64 回答、monoclestheblind 补了 FC20 原生 MS/TP 拨码关键澄清，楼主两次致谢（最近 12-10 11:54 UTC）——主问题已结案。剩余可补的只有一处没人说清的：FC20 作 FW-14 扩展 IO（Modbus 模式）时 BACnet 块该放 FW-14 的 Sedona 里、不是每台 FC20 里。回复稿见 REPLIES_ROUND2.md；帖在降温，发出时点由硬门裁定决定，拖久了价值会掉。
 2. **Bayweb to niagara**（中对口，原则已答未确认）https://www.reddit.com/r/BuildingAutomation/comments/1yfbtvz/bayweb_to_niagara/
    2 天前、3 评论。Bayweb 集成进 Niagara，前人已给 REST API＋HTTP Card＋JSON toolkit 路线，楼主未确认。我方能补：一个具体的 REST/JSON 例子与映射。价值中等。
 3. **IoT electrical metering solution suggestion**（边缘：选型帖非故障帖）https://www.reddit.com/r/BuildingAutomation/comments/1ybpewm/iot_electrical_metering_solution_suggestion/

@@ -16,12 +16,15 @@
 | 2026-12-07 | 0 | 0 | 0 | 0 | 下载晨间 gh API 实查仍 0 |
 | 2026-12-08 | 0 | 0 | 0 | 0 | 下载晚间 gh API 实查仍 0、star 0。首看数据（12-08 22:1x 设备浏览器只读核查，来源＝各帖 Post Insights）：外部首帖 r/BuildingAutomation 浏览 5,760、score 10、评论 12（新增 Relevant_Throat_7277、PV_DAQ、hunterguy35、twobarb 等）、赞率 70.8%、分享 2；自有社区种子帖浏览 RS-485 58／偏移 47／欢迎 71／Practical 字节序 65，评论全 0；社区周访客 Industrial 1、Practical 3（About 页）。AI 观察：无 bot/ChatGPT/spam 指控；vibe coded 质疑仍在（Capital_Rule6428、filipo11121），但 ApexConsulting 已公开反驳质疑者。评论均为表态/讨论、无具体设备问题，具名问题仍 0。今晚 22:30 用户亲发 r/PLC 第二帖（关键动作台账第 4 条） |
 | 2026-12-09 | 0 | 0 | 0 | 0 | 下载晚间 gh API 实查仍 0、star 0。主动出击第一批 4 条回复已发（r/PLC×3、r/BuildingAutomation×1，16:29–16:33，链接见 ENGAGEMENT_ROUND1 登记表），18:35 检查无新回复、无质疑信号。r/PLC 第二帖 21:55 叫停：用户发帖时发现社区规则三条冲突（禁 AI 文本含评论／禁自推／标题须完整问题），今晚不发；规则普查 7/7 完成（COMMUNITY_RULES.md）：r/PLC 判放弃（AI 代发）、BA 可蹲、HVAC 慎用；已发 3 条 r/PLC 回复与规则 1 冲突，删/留待用户裁定。Node-RED 第三帖终稿已备（发布等硬门裁定） |
+| 2026-12-10 | （未查） | 0 | 0 | 0 | 当日未查下载数（次晨补查见下行） |
+| 2026-12-11 | **2** | 0 | 0 | 0 | 05:40 gh API 实查：v0.3 zip download_count=2（12-09 晚为 0，发生时点在 12-10～12-11 间，API 无逐日明细）；star 仍 0。漏斗第一环首次动了 |
 
 ## 下载明细
 
 | # | 日期 | 数量 | 来源（Release/链接） | 证据 |
 |---|---|---|---|---|
 | 0 | 2026-12-06 | 0（基线） | v0.3 Release 资产 iot-probe-v0.3.zip（56,732 字节，12-06 补挂；此前 Release 无资产、下载无从计数） | GitHub API 实查 download_count=0（监督已独立复核） |
+| 1 | 2026-12-11 | 2（累计） | v0.3 Release 资产 iot-probe-v0.3.zip | 2026-12-11 05:40 gh API 实查 download_count=2；下载者身份与逐日分布 API 不提供，未核 |
 
 ## 具名工程师具体问题
 

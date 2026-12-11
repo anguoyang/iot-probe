@@ -51,10 +51,10 @@ https://www.reddit.com/r/PLC/comments/1y3g9tp/opentherm_to_plc_integration/
 ## 效果登记（按帖逐条，汇总经监督报总管）
 | 帖 | 发出时间 | 72h 反应 | 跟进记录 |
 |---|---|---|---|
-| r/PLC Delta HMI×BL102 https://old.reddit.com/r/PLC/comments/1ycgtm9/delta_hmi_no_data_polling_from_gateway_bl102/19tuourbagejn/ | 2026-12-09 16:29–16:33 JST | 观察中（窗口至 12-12 ~16:30） | 发出时无警告/删除 |
-| r/PLC Micro850×PowerFlex https://old.reddit.com/r/PLC/comments/1y7uoe9/micro850_to_powerflex_525_modbus_rtu/19tuovgrkyqtf/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
+| r/PLC Delta HMI×BL102 https://old.reddit.com/r/PLC/comments/1ycgtm9/delta_hmi_no_data_polling_from_gateway_bl102/19tuourbagejn/ | 2026-12-09 16:29–16:33 JST | **已删除**（用户 2026-12-11 裁定保号）：删除后回读验证——单评论链接重开显示「there doesn't seem to be anything here」（2026-12-11 浏览器复核） | 发出时无警告/删除 |
+| r/PLC Micro850×PowerFlex https://old.reddit.com/r/PLC/comments/1y7uoe9/micro850_to_powerflex_525_modbus_rtu/19tuovgrkyqtf/ | 2026-12-09 16:29–16:33 JST | **已删除**（同上，回读同为不存在） | 发出时无警告/删除 |
 | r/BuildingAutomation ALC 接管 https://old.reddit.com/r/BuildingAutomation/comments/1ybcjm2/can_you_deceipher_automated_logic/19tuow2g5pyn4/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
-| r/PLC 无硬件先测 SCADA https://old.reddit.com/r/PLC/comments/1y7hstb/how_do_you_test_scadaplc_integration_with_field/19tuowlj9jp42/ | 2026-12-09 16:29–16:33 JST | 观察中 | 发出时无警告/删除 |
+| r/PLC 无硬件先测 SCADA https://old.reddit.com/r/PLC/comments/1y7hstb/how_do_you_test_scadaplc_integration_with_field/19tuowlj9jp42/ | 2026-12-09 16:29–16:33 JST | **已删除**（同上，回读同为不存在） | 发出时无警告/删除 |
 
 ## 2026-12-11 05:41–05:44 复查（浏览器只读，5 帖全开）
 - 4 条回复帖：我方评论下新回复全 0；Delta 帖评论 4、Micro850 帖 19、ALC 帖 23、SCADA 帖 8。SCADA 帖我方评论 score 0（赞率 18–30%，被踩，无文字质疑）。

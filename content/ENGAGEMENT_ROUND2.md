@@ -17,4 +17,5 @@
 - BA 首帖评论数 12→13（普查时顺带看到），增长复查仍按 12-11 晚执行。
 
 ## 状态
-硬门未解除前不写稿不发；解除后按 1→2 顺序写稿送签，3 号备选。
+- 2026-12-11 用户裁定硬门部分解除（禁 AI 社区不碰、清白社区解禁）。1 号 EasyIO 回复：监督签字＋deai 过闸双签后已发——2026-12-11 06:23 JST，permalink https://old.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/19txi50b50wo5/ ，回读全文与定版一致，72h 观察至 12-14 ~06:23。
+- 2 号 Bayweb、3 号计量选型：待写稿送签（两签齐才发）。

@@ -19,3 +19,9 @@
 ## 状态
 - 2026-12-11 用户裁定硬门部分解除（禁 AI 社区不碰、清白社区解禁）。1 号 EasyIO 回复：监督签字＋deai 过闸双签后已发——2026-12-11 06:23 JST，permalink https://old.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/19txi50b50wo5/ ，回读全文与定版一致，72h 观察至 12-14 ~06:23。
 - 2 号 Bayweb、3 号计量选型：待写稿送签（两签齐才发）。
+
+## 2026-12-12 晚普查回读（浏览器实查 22:07–22:41 JST）
+- **Bayweb 帖全文回读后降级**：实际 4 条评论，Relevant_Throat_7277 已给出完整走法（API 凭据/端点先行、先拉原始响应、小点集先行、陈旧值看时间戳、只读验证不写回）——我方原计划补的点（只读优先、陈旧值）已被覆盖，且 Bayweb 是 API/JSON、非我方工具的 Modbus/BACnet 扫描面，硬回价值低。**建议放弃 2 号**，待监督确认。
+- **BA 近 3 天（12-10～12）新帖**：合格候选仅 1 条——Distech ECY-S1000 二手机上手帖（u/thesmokedjoint，12-10，13 评论）：https://www.reddit.com/r/BuildingAutomation/comments/1yhgeoi/picked_up_some_distech_ecys1000_controllers_and/ 问复位、授权会不会锁、要什么软件、支不支持 Modbus/BACnet。属接管类（漏斗 A 档边），写稿前须先核 Distech 授权事实、不许编。
+- **Node-RED 论坛近 14 天 Modbus**：仅 2 条——①原生库无编译链安装（功能请求，非求助）https://discourse.nodered.org/t/support-installation-of-native-libraries-on-targets-without-c-compiler-tool-chain/102351 ；②Nibe 热泵 Modbus TCP 连不上、Address 栏不会填（11-27 开帖、12-12 仍在回复）https://discourse.nodered.org/t/node-red-contrib-nibetcp/102254 ——②可作论坛回复候选（讲清 Modbus TCP 地址＝IP:端口＋unit id），须登录后才发、与第三帖共用登录卡点。
+- **自家社区访客复取**：r/PracticalIoT 周访客 3（与 12-08 持平）、r/IndustrialIoTField 2（12-08 为 1）；两家近 7/30 天发帖均为 0。按预设判定（两家均 <10）：**停投种子帖、社区保留不删**，待监督签字确认。

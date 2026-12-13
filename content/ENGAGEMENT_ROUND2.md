@@ -26,3 +26,10 @@
 - **Node-RED 论坛近 14 天 Modbus**：仅 2 条——①原生库无编译链安装（功能请求，非求助）https://discourse.nodered.org/t/support-installation-of-native-libraries-on-targets-without-c-compiler-tool-chain/102351 ；②Nibe 热泵 Modbus TCP 连不上、Address 栏不会填（11-27 开帖、12-12 仍在回复）https://discourse.nodered.org/t/node-red-contrib-nibetcp/102254 ——②可作论坛回复候选（讲清 Modbus TCP 地址＝IP:端口＋unit id），须登录后才发、与第三帖共用登录卡点。
 - **自家社区访客复取**：r/PracticalIoT 周访客 3（与 12-08 持平）、r/IndustrialIoTField 2（12-08 为 1）；两家近 7/30 天发帖均为 0。按预设判定（两家均 <10）：**停投种子帖、社区保留不删**，监督 2026-12-12 已签字确认。
 - **Distech 回复已发**：监督签字＋过闸（强/弱痕迹 0）后，2026-12-12 23:09 JST 以 jackyintokyo 发出，permalink https://old.reddit.com/r/BuildingAutomation/comments/1yhgeoi/picked_up_some_distech_ecys1000_controllers_and/19u0j9dxhcy77/ ，回读与签字稿逐字一致；稿存 REPLIES_ROUND3.md、事实底稿 DISTECH_FACTS.md。72h 观察至 12-15 ~23:09。
+
+## EasyIO 72h 观察终态（2026-12-14 07:15 只读复查）
+
+- 我方评论 score **2**；帖子总评论 12。
+- **楼主 CharacterInspector28 于 2026-12-11 12:35 JST 直接回复我方评论**，原文："Thank you for this information. Just a question, is sedona a licensed software?"（1 分，无下层回复）。本线复查曾漏看此条（只看分数未看楼层），12-14 才发现，已报监督与主会话。
+- 全帖 12 条评论通读：无 AI/bot/spam/自推指控，账号扣分 0。
+- 追答稿已备（REPLIES_ROUND2.md 第 2 件），走两签中。

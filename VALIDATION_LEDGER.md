@@ -35,6 +35,12 @@
 |---|---|---|---|---|---|---|
 | - | - | - | - | - | - | - |
 
+## 具名追问（单列，不计门槛；监督 2026-12-14 裁定）
+
+| # | 日期 | 姓名/账号 | 问什么 | 来源链接 |
+|---|---|---|---|---|
+| 1 | 2026-12-11 | CharacterInspector28（EasyIO 帖楼主） | Sedona 是否收费授权（"is sedona a licensed software?"） | https://old.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/19txi50b50wo5/（我方评论楼层内） |
+
 ## 具名购买意向
 
 | # | 日期 | 姓名/账号 | 工作邮箱（脱敏记录） | 常用设备 | 来源链接 |

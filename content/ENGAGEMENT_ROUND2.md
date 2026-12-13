@@ -33,3 +33,10 @@
 - **楼主 CharacterInspector28 于 2026-12-11 12:35 JST 直接回复我方评论**，原文："Thank you for this information. Just a question, is sedona a licensed software?"（1 分，无下层回复）。本线复查曾漏看此条（只看分数未看楼层），12-14 才发现，已报监督与主会话。
 - 全帖 12 条评论通读：无 AI/bot/spam/自推指控，账号扣分 0。
 - 追答稿已备（REPLIES_ROUND2.md 第 2 件），走两签中。
+
+## EasyIO 追答已发（2026-12-14 07:19 JST）
+
+- 双签齐：监督签＋过闸签（强 0／弱 0）。
+- 发出链接：https://old.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/19u2xbdd4yo2t/
+- 回读与定版逐字一致；无其他动作（无投票、无其他发言）。
+- 后续：随日常复查顺带看楼主有无再回，不单设观察窗。

@@ -36,3 +36,5 @@ r/BuildingAutomation（COMMUNITY_RULES.md，2026-12-09 核查）：规则仅 2 �
 > The tool is usually where the money comes in, but on EasyIO you don't use Tridium's workbench anyway. The FWs are programmed with CPT Tools, which Johnson Controls gives away as open source, and EasyIO's whole pitch is that licenses and maintenance are baked into the price of the controller. A secondhand FW-14 doesn't need any license top-up before you can program it.
 
 范围：只答授权问题，不带产品/链接；未核项（Neo 系列 EP 工具授权口径）不写。
+
+过闸：2026-12-14 通过（强痕迹 0、弱痕迹 0，签字＝过闸对话 9574a18f）。监督签待齐，齐后发出。

@@ -24,3 +24,15 @@ r/BuildingAutomation（COMMUNITY_RULES.md，2026-12-09 核查）：规则仅 2 �
 - 做什么：在该帖下发一条顶层回复，只补「BACnet 块在该拓扑里放 FW-14」＋改名工时提醒。
 - 绝不做什么：不带任何链接、产品名、工具名、价格；不提自家原型；不回复串里其他人的政治玩笑支线（spyware 那几条）；不点赞刷存在。
 - 边界：只在 r/BuildingAutomation 这一帖、回复这一种形态；发出后按 ENGAGEMENT 登记逐条对账，72h 无反应不追加。
+
+## 2. EasyIO 帖追答：Sedona 是否收费授权（楼主 CharacterInspector28 于 2026-12-11 12:35 JST 提问）
+
+事实底稿（2026-12-14 检索核实）：①Sedona Framework 本体由 Tridium 以 Academic Free License 3.0 开源、免版税（sedona-alliance.org 许可证页）；②Sedona 应用无运行时授权费（Contemporary Controls 产品介绍文档原文）；③EasyIO 的编程工具是 CPT Tools，JCI 官方称其为开源软件，EasyIO 口径为「No licensing fees」、授权与年维护含在控制器一次性价格内（JCI FW-14 官方产品页）。
+
+定版回复（英文，待两签）：
+
+> No license to buy, at least not for what you're doing. Sedona itself is open source. Tridium released the framework under the Academic Free License and there are no runtime licenses on Sedona apps.
+>
+> The tool is usually where the money comes in, but on EasyIO you don't use Tridium's workbench anyway. The FWs are programmed with CPT Tools, which Johnson Controls gives away as open source, and EasyIO's whole pitch is that licenses and maintenance are baked into the price of the controller. A secondhand FW-14 doesn't need any license top-up before you can program it.
+
+范围：只答授权问题，不带产品/链接；未核项（Neo 系列 EP 工具授权口径）不写。

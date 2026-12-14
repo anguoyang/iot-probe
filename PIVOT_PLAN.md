@@ -2,7 +2,7 @@
 
 ## ChatGPT 意见要点（原文在本线对话 2026-12-15 用户消息）
 - 不赞成 12-20 直接关停 IoT 方向；原产品切入点（字节序/偏移基础诊断）太窄。
-- 证据解读：首帖 6,532 浏览 vs 下载 2——话题有传播力，产品没给下载理由；两条真人互动（EasyIO、Distech）都指向「旧系统接管」场景。
+- 证据解读：首帖 6,532 浏览 vs 下载 2——话题有传播力，产品没给下载理由；已证实的真人互动只有 EasyIO 一条（Distech 帖仍在观察、无回复证据，2026-12-15 经 Issue #21 纠偏），接管场景信号来自 EasyIO 互动＋Distech 这类帖子的存在本身，只算线索、不算验证。
 - 竞品压力实：BACManager $149 功能远超我方，我方 Pro 同价且无真机验证，正面竞争不成立。
 - 六个候选方向：BAS Takeover Doctor（首选）、Commissioning Doctor、TrendDoctor、固定价技术服务、设备集成数字包、RegisterMap Studio；通用 Probe Pro 垫底。
 - 渠道要扩：HVAC-Talk、Niagara Marketplace、ControlHive、BACnet International 等集成商聚集地，不只蹲 Reddit/Node-RED。

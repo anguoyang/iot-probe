@@ -46,3 +46,8 @@
 - 链接：https://discourse.nodered.org/t/pre-checking-modbus-registers-before-wiring-them-into-a-flow/102394
 - 登录方式：用户本人接管浏览器点「Log in with GitHub」完成（账号 anguoyang，GitHub 关联新建）；回读标题/分类（Share Your Projects）/正文五段与双签定版逐字一致（Repo 裸链被 Discourse 渲染成 GitHub 预览卡，属平台渲染、非文本变更）。
 - Nibe 回复（两签齐）已紧接着派出发布，回读后补记。
+
+## Nibe 回复已发（2026-12-15 00:29 JST）
+
+- 链接：https://discourse.nodered.org/t/node-red-contrib-nibetcp/102254/7 （帖内第 7 楼，anguoyang）
+- 回读与双签定版逐字一致；无其他动作。论坛两件（第三帖＋Nibe）全部落地，登录卡点销项。

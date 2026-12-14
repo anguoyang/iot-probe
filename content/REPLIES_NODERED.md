@@ -17,3 +17,5 @@
 > If the socket connects but reads still fail inside the node, you're past the connection problem and into register/unit-id territory, which is a much smaller haystack.
 >
 > Which model is it, by the way? Like the reply above says, that decides whether native Modbus TCP exists at all.
+
+过闸：2026-12-14 通过（强 0、弱 0）。监督签待齐；论坛登录完成、两签齐即发。

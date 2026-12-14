@@ -40,3 +40,9 @@
 - 发出链接：https://old.reddit.com/r/BuildingAutomation/comments/1ygoagh/johnson_control_easy_io/19u2xbdd4yo2t/
 - 回读与定版逐字一致；无其他动作（无投票、无其他发言）。
 - 后续：随日常复查顺带看楼主有无再回，不单设观察窗。
+
+## Node-RED 论坛第三帖已发（2026-12-15 00:28 JST）
+
+- 链接：https://discourse.nodered.org/t/pre-checking-modbus-registers-before-wiring-them-into-a-flow/102394
+- 登录方式：用户本人接管浏览器点「Log in with GitHub」完成（账号 anguoyang，GitHub 关联新建）；回读标题/分类（Share Your Projects）/正文五段与双签定版逐字一致（Repo 裸链被 Discourse 渲染成 GitHub 预览卡，属平台渲染、非文本变更）。
+- Nibe 回复（两签齐）已紧接着派出发布，回读后补记。
